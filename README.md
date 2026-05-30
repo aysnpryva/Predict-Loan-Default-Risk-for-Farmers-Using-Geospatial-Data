@@ -1,4 +1,4 @@
-# 🌾 Fermer Kredit Defolt Riski — Geospatial ML Layihəsi
+#  Fermer Kredit Defolt Riski — Geospatial ML Layihəsi
 
 ## Layihə Haqqında
 Bu layihə kənd təsərrüfatı kredit məlumatlarını peyk və torpaq məlumatları
